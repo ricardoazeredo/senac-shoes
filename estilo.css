@@ -39,3 +39,37 @@
 #btn-busca:hover {
     background-color: #d5c8c8;
 }
+
+.conteudo-principal{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 232px;
+}
+
+.barra-lateral {
+    width:300px;
+    height: 100vh;
+    background-color: #0935fa;
+}
+
+.produtos {
+    width: 100vw;
+    margin-left: 48px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+}
+.fotos-tenis{
+    width: 320px;
+}
+.descricao-tenis{
+    width: 100vw;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    
+}
