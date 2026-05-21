@@ -18,3 +18,24 @@
 #logo {
     width: 100px;
 }
+
+.campo-busca{
+    width: 500px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+#btn-busca{
+    border: none;
+    border-radius: 5px;
+    width:100px;
+    padding: 10px;
+    background-color: #fff;
+    color: #0a0268;
+    font-weight: bold; 
+    font-size: 16px;
+    cursor: pointer;
+}
+#btn-busca:hover {
+    background-color: #d5c8c8;
+}
