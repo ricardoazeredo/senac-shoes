@@ -14,10 +14,9 @@ body {
 /* Estilos do Cabeçalho */
 .header-custom {
     background-color: #1a233a;
-    color: white;
-    padding: 15px 0;
+    color: white;    
     box-shadow: 0 2px 8px #0000001a;
-    margin: 2rem;
+    margin: 1.2rem;
     border-bottom: 1px solid #1a233a;
     display: flex;
     align-items: center;    
@@ -30,7 +29,7 @@ body {
     min-width: 150px;
 }
 .logo-img {
-    height: 60px;
+    width: 140px;
 }
 
 .search-section {
