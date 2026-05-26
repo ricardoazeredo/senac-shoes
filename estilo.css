@@ -72,6 +72,10 @@ body {
     opacity: 0.8;
 }
 
+.icon-btn i {
+    font-size: 18px;
+}
+
 /* Layout Principal */
 .container {
     display: flex;
