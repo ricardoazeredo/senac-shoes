@@ -1,113 +1,213 @@
+/* Reset básico para padronizar o layout em todos os navegadores */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
-.header {
-    background-color: #0a0268;
-    margin: 20px 70px;
-    padding: 16px;
-
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-
+body {
+    background-color: #f8f9fa;
+    color: #333;
 }
 
-#logo {
-    width: 100px;
+/* Estilos do Cabeçalho */
+.header-custom {
+    background-color: #1a233a;
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
-.campo-busca{
-    width: 500px;
-    padding: 10px;
-    border: none;
-    border-radius: 5px;
+.logo-section {
+    font-size: 20px;
+    font-weight: bold;
+    min-width: 150px;
 }
-#btn-busca{
-    border: none;
-    border-radius: 5px;
-    width:100px;
-    padding: 10px;
-    background-color: #fff;
-    color: #0a0268;
-    font-weight: bold; 
-    font-size: 16px;
+
+.search-section {
+    flex: 1;
+    max-width: 500px;
+    margin: 0 30px;
+}
+
+.search-input {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px 0 0 4px;
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.btn-search {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+    padding: 10px 15px;
     cursor: pointer;
-}
-#btn-busca:hover {
-    background-color: #d5c8c8;
+    color: #333;
 }
 
-.conteudo-principal{
+.btn-search:hover {
+    background-color: #f8f9fa;
+}
+
+.icons-section {
+    min-width: 120px;
+    justify-content: flex-end;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 5px;
+    transition: opacity 0.3s;
+}
+
+.icon-btn:hover {
+    opacity: 0.8;
+}
+
+/* Layout Principal */
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+/* Barra Lateral (Filtros) */
+.barra-lateral {
+    width: 250px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.filtro-grupo {
+    margin-bottom: 20px;
+}
+
+.filtro-grupo h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+.filtro-grupo ul {
+    list-style: none;
+}
+
+.filtro-grupo li {
     display: flex;
     justify-content: space-between;
-    margin: 0 232px;
+    font-size: 14px;
+    padding: 5px 0;
+    color: #555;
+    cursor: pointer;
 }
 
-.barra-lateral {
-    width:300px;
-    height: 100vh;
-    background-color: #0935fa;
-}
-
-.produtos {
-    width: 80%;
-    margin-left: 48px;
-}
-
-.card {
-    border: 1px solid #ccc;
-    padding: 20px;
-    border-radius: 5px;
-    display: flex;
-    margin: 10px 0;
-}
-.fotos-tenis{
-    width: 320px;
-}
-.descricao-tenis{
-    width: 100vw;
-    padding: 10px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;    
-}
-.titulo-produto{
-    font-size: 28px;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-.preco{
-    color:#0935fa;
-    font-size: 32px;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-.botoes{
-    display: flex;
-}
-.botao-carrinho{
-    width: 200px;
-    height: 48px;
-    background-color: #0935fa;
+.botoes-filtro button {
     padding: 10px;
     border: none;
-    font-weight: bold;
-    color: #fff;
-    border-radius: 5px;
-
-    margin-top: 10px;
-    margin-right: 10px;
+    border-radius: 4px;
+    cursor: pointer;
 }
-.btn-favoritos{
-    background-color: #ccc;
+
+.btn-filtrar {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.btn-resetar {
+    background-color: #e9ecef;
+}
+
+/* Área de Produtos */
+.area-produtos {
+    flex: 1; /* Ocupa o restante do espaço disponível */
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.ordenacao {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Cartão de cada Produto */
+.cartao-produto {
     display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 48px;
-    margin-top: 10px;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.imagem-produto {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: red;
+    color: white;
+    padding: 2px 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.estrelas {
+    color: #ffc107;
+    margin-bottom: 5px;
+}
+
+.titulo-produto {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.preco {
+    margin-bottom: 15px;
+}
+
+.preco-atual {
+    font-size: 18px;
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.preco-antigo {
+    font-size: 14px;
+    text-decoration: line-through;
+    color: #999;
+    margin-left: 10px;
+}
+
+.acoes button {
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.btn-carrinho {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.btn-icone {
+    background-color: #f8f9fa;
+    border: 1px solid #ddd !important;
 }

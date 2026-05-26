@@ -3,113 +3,137 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Senac Shoes</title>
+    <title>Senac Shoes com Bootstrap 5</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="estilo.css">
 </head>
-<body>
-    <header class="header">
-        <img src="img/logo.png" alt="logo" id="logo">
-        <form action="" method="get">
-            <input type="text" name="busca" class="campo-busca" placeholder="Qual modelo que você procura?">
-            <input type="submit" value="Buscar" id="btn-busca">
-        </form>
-        <nav>
-            <img src="img\account_circle_27dp_F1F1F1_FILL0_wght400_GRAD0_opsz24.svg" alt="perfil">
-            <img src="img\favorite_27dp_F1F1F1_FILL0_wght400_GRAD0_opsz24.svg" alt="Favoritos">
-            <img src="img\shopping_bag_27dp_F1F1F1_FILL0_wght400_GRAD0_opsz24.svg" alt="carrinho de compra">
-        </nav>
-    </header>
-    <main class="conteudo-principal">
-        <aside class="barra-lateral">
-            
-        </aside>
-        <section class="produtos">
-            <div class="card">
-                <img src="img\shoes1.jpg" alt="Tênis Adidas Lite Racer" class="fotos-tenis">
-                <div class="descricao-tenis">
-                    <p class="titulo-produto">Tênis Adidas Lite Racer</p>
-                    <p class="preco">R$179.99</p>
-                    <div class="botoes">
-                        <button class="botao-carrinho">Colocar no carrinho</button>
-                        <a type="button" href="#" class="btn-favoritos">
-                            <img src="img\favorite_27dp_F1F1F1_FILL0_wght400_GRAD0_opsz24.svg" alt="Favoritos">
-                        </a>
-                        
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <img src="img\shoes2.jpg" alt="Sapatenis Lona SW Shoes" class="fotos-tenis">
-                <div class="descricao-tenis">
-                    <p class="titulo-produto">Sapatenis Lona SW Shoes</p>
-                    <p class="preco">R$179.99</p>
-                    <div class="botoes">
-                        <button class="botao-carrinho">Colocar no carrinho</button>
-                        <a type="button" href="#" class="btn-favoritos">
-                            <img src="img\favorite_27dp_F1F1F1_FILL0_wght400_GRAD0_opsz24.svg" alt="Favoritos">
-                        </a>
-                        
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <img src="img\shoes3.jpg" alt="Tênis Casual Masculino SB" class="fotos-tenis">
-                <div class="descricao-tenis">
-                    <p class="titulo-produto">Tênis Casual Masculino SB</p>
-                    <p class="preco">R$179.99</p>
-                    <div class="botoes">
-                        <button class="botao-carrinho">Colocar no carrinho</button>
-                        <a type="button" href="#" class="btn-favoritos">
-                            <img src="img\favorite_27dp_F1F1F1_FILL0_wght400_GRAD0_opsz24.svg" alt="Favoritos">
-                        </a>
-                        
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <img src="img\shoes4.jpg" alt="Tênis Slip On Infantil" class="fotos-tenis">
-                <div class="descricao-tenis">
-                    <p class="titulo-produto">Tênis Slip On Infantil</p>
-                    <p class="preco">R$179.99</p>
-                    <div class="botoes">
-                        <button class="botao-carrinho">Colocar no carrinho</button>
-                        <a type="button" href="#" class="btn-favoritos">
-                            <img src="img\favorite_27dp_F1F1F1_FILL0_wght400_GRAD0_opsz24.svg" alt="Favoritos">
-                        </a>
-                        
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <img src="img\shoes5.jpg" alt="Tênis Olympikus Urano" class="fotos-tenis">
-                <div class="descricao-tenis">
-                    <p class="titulo-produto">Tênis Olympikus Urano</p>
-                    <p class="preco">R$179.99</p>
-                    <div class="botoes">
-                        <button class="botao-carrinho">Colocar no carrinho</button>
-                        <a type="button" href="#" class="btn-favoritos">
-                            <img src="img\favorite_27dp_F1F1F1_FILL0_wght400_GRAD0_opsz24.svg" alt="Favoritos">
-                        </a>
-                        
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <img src="img\shoes6.jpg" alt="Tênis Adidas Lite Racer" class="fotos-tenis">
-                <div class="descricao-tenis">
-                    <p class="titulo-produto">Tênis Adidas Lite Racer</p>
-                    <p class="preco">R$179.99</p>
-                    <div class="botoes">
-                        <button class="botao-carrinho">Colocar no carrinho</button>
-                        <a type="button" href="#" class="btn-favoritos">
-                            <img src="img\favorite_27dp_F1F1F1_FILL0_wght400_GRAD0_opsz24.svg" alt="Favoritos">
-                        </a>
-                        
-                    </div>
-                </div>
-            </div>
-        </section>
+<body class="bg-light">
 
+    <header class="header-custom">
+        <div class="container-fluid d-flex justify-content-between align-items-center px-4">
+            <!-- Logo -->
+            <div class="logo-section">
+                <div class="fs-4 fw-bold">SENAC SHOES</div>
+            </div>
+            
+            <!-- Search Bar -->
+            <div class="search-section">
+                <div class="input-group">
+                    <input type="text" class="form-control search-input" placeholder="Qual o modelo que você procura?">
+                    <button class="btn btn-search" type="button">
+                        <i class="icon-search">🔍</i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Icons Section -->
+            <div class="icons-section d-flex gap-3">
+                <button class="icon-btn" title="Minha Conta">👤</button>
+                <button class="icon-btn" title="Favoritos">❤️</button>
+                <button class="icon-btn" title="Carrinho">🛒</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="row">
+            
+            <aside class="col-md-3 mb-4">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        
+                        <h5 class="card-title fs-6 fw-bold border-bottom pb-2">Categorias</h5>
+                        <ul class="list-group list-group-flush mb-4 text-secondary">
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
+                                Masculino <span class="text-muted small">12</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
+                                Feminino <span class="text-muted small">24</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
+                                Esportivo <span class="text-muted small">20</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
+                                Treino <span class="text-muted small">15</span>
+                            </li>
+                        </ul>
+
+                        <h5 class="card-title fs-6 fw-bold border-bottom pb-2">Cor</h5>
+                        <ul class="list-group list-group-flush mb-4 text-secondary">
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
+                                Azul <span class="text-muted small">10</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
+                                Vermelho <span class="text-muted small">12</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
+                                Preto <span class="text-muted small">43</span>
+                            </li>
+                        </ul>
+
+                        <div class="d-grid gap-2 d-md-flex">
+                            <button class="btn btn-primary btn-sm flex-grow-1">Filtrar</button>
+                            <button class="btn btn-light btn-sm flex-grow-1 border">Resetar</button>
+                        </div>
+                        
+                    </div>
+                </div>
+            </aside>
+
+            <section class="col-md-9">
+                <div class="mb-3 text-muted small">
+                    <span>↑ Ordenar por popularidade</span>
+                </div>
+
+                <div class="card shadow-sm border-0 mb-3 p-3">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-3 position-relative text-center">
+                            <span class="badge bg-danger position-absolute top-0 start-0">-30%</span>
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop" class="img-fluid rounded" alt="Tênis Adidas Lite Racer" style="max-width: 150px; height: auto;">
+                        </div>
+                        <div class="col-md-9">
+                            <div class="card-body py-0">
+                                <div class="text-warning mb-1">★★★★★</div>
+                                <h2 class="card-title fs-6">Tênis Adidas Lite Racer</h2>
+                                <div class="mb-3">
+                                    <span class="fs-5 fw-bold text-primary">R$ 179,99</span>
+                                    <span class="text-decoration-line-through text-muted ms-2 small">R$ 259,99</span>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <button class="btn btn-primary btn-sm btn-carrinho">Colocar no Carrinho</button>
+                                    <button class="btn btn-light btn-sm border">♡</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm border-0 mb-3 p-3">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-3 position-relative text-center">
+                            <img src="https://images.unsplash.com/photo-1570637639235-2b72a5e8e9f7?w=300&h=300&fit=crop" class="img-fluid rounded" alt="Sapatênis Lona" style="max-width: 150px; height: auto;">
+                        </div>
+                        <div class="col-md-9">
+                            <div class="card-body py-0">
+                                <div class="text-warning mb-1">★★★★★</div>
+                                <h2 class="card-title fs-6">Sapatenis Lona SW Shoes Masculino Acompanha Chinelo Branco - Chumbo</h2>
+                                <div class="mb-3">
+                                    <span class="fs-5 fw-bold text-primary">R$ 90,00</span>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <button class="btn btn-primary btn-sm btn-carrinho">Colocar no Carrinho</button>
+                                    <button class="btn btn-light btn-sm border">♡</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </div>
     </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
