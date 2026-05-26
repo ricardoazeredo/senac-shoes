@@ -39,44 +39,80 @@
         <div class="row">
             
             <aside class="col-md-3 mb-4">
-                <div class="card shadow-sm border-0">
-                    <div class="card-body">
-                        
-                        <h5 class="card-title fs-6 fw-bold border-bottom pb-2">Categorias</h5>
-                        <ul class="list-group list-group-flush mb-4 text-secondary">
-                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
-                                Masculino <span class="text-muted small">12</span>
-                            </li>
-                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
-                                Feminino <span class="text-muted small">24</span>
-                            </li>
-                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
-                                Esportivo <span class="text-muted small">20</span>
-                            </li>
-                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
-                                Treino <span class="text-muted small">15</span>
-                            </li>
-                        </ul>
-
-                        <h5 class="card-title fs-6 fw-bold border-bottom pb-2">Cor</h5>
-                        <ul class="list-group list-group-flush mb-4 text-secondary">
-                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
-                                Azul <span class="text-muted small">10</span>
-                            </li>
-                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
-                                Vermelho <span class="text-muted small">12</span>
-                            </li>
-                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 py-1">
-                                Preto <span class="text-muted small">43</span>
-                            </li>
-                        </ul>
-
-                        <div class="d-grid gap-2 d-md-flex">
-                            <button class="btn btn-primary btn-sm flex-grow-1">Filtrar</button>
-                            <button class="btn btn-light btn-sm flex-grow-1 border">Resetar</button>
+                <div class="accordion shadow-sm border-0" id="accordionFiltros">
+                    <!-- Categorias -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCategoria" aria-expanded="true" aria-controls="collapseCategoria">
+                                Categorias
+                            </button>
+                        </h2>
+                        <div id="collapseCategoria" class="accordion-collapse collapse show" data-bs-parent="#accordionFiltros">
+                            <div class="accordion-body p-3">
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="check-masculino">
+                                    <label class="form-check-label d-flex justify-content-between flex-grow-1" for="check-masculino">
+                                        Masculino <span class="text-muted small ms-auto">12</span>
+                                    </label>
+                                </div>
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="check-feminino">
+                                    <label class="form-check-label d-flex justify-content-between flex-grow-1" for="check-feminino">
+                                        Feminino <span class="text-muted small ms-auto">24</span>
+                                    </label>
+                                </div>
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="check-esportivo">
+                                    <label class="form-check-label d-flex justify-content-between flex-grow-1" for="check-esportivo">
+                                        Esportivo <span class="text-muted small ms-auto">20</span>
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="check-treino">
+                                    <label class="form-check-label d-flex justify-content-between flex-grow-1" for="check-treino">
+                                        Treino <span class="text-muted small ms-auto">15</span>
+                                    </label>
+                                </div>
+                            </div>
                         </div>
-                        
                     </div>
+
+                    <!-- Cores -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCor" aria-expanded="false" aria-controls="collapseCor">
+                                Cor
+                            </button>
+                        </h2>
+                        <div id="collapseCor" class="accordion-collapse collapse" data-bs-parent="#accordionFiltros">
+                            <div class="accordion-body p-3">
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="check-azul">
+                                    <label class="form-check-label d-flex justify-content-between flex-grow-1" for="check-azul">
+                                        Azul <span class="text-muted small ms-auto">10</span>
+                                    </label>
+                                </div>
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="check-vermelho">
+                                    <label class="form-check-label d-flex justify-content-between flex-grow-1" for="check-vermelho">
+                                        Vermelho <span class="text-muted small ms-auto">12</span>
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="check-preto">
+                                    <label class="form-check-label d-flex justify-content-between flex-grow-1" for="check-preto">
+                                        Preto <span class="text-muted small ms-auto">43</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botões de Ação -->
+                <div class="d-grid gap-2 d-md-flex mt-3">
+                    <button class="btn btn-primary btn-sm flex-grow-1">Filtrar</button>
+                    <button class="btn btn-light btn-sm flex-grow-1 border">Resetar</button>
                 </div>
             </aside>
 
