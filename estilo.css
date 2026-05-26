@@ -16,13 +16,21 @@ body {
     background-color: #1a233a;
     color: white;
     padding: 15px 0;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 8px #0000001a;
+    margin: 2rem;
+    border-bottom: 1px solid #1a233a;
+    display: flex;
+    align-items: center;    
+    jsustify-content: space-around;
 }
 
 .logo-section {
     font-size: 20px;
     font-weight: bold;
     min-width: 150px;
+}
+.logo-img {
+    height: 60px;
 }
 
 .search-section {
@@ -276,4 +284,34 @@ body {
     margin-bottom: 0;
     display: flex;
     align-items: center;
+}
+
+/* Star Rating System */
+.star-rating {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    cursor: pointer;
+}
+
+.star {
+    font-size: 18px;
+    color: #ffc107;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.star:hover,
+.star.active {
+    color: #ffc107;
+}
+
+.star.hover {
+    transform: scale(1.2);
+}
+
+.rating-value {
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
 }
